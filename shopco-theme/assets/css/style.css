@@ -1,0 +1,24 @@
+:root{ --bg:#fff; --muted:#f7f7f7; --black:#0b0b0b; --pad:14px; --max-w:420px; }
+*{box-sizing:border-box}
+body{font-family:Arial,Helvetica,sans-serif;margin:0;background:var(--bg);color:var(--black);}
+.site{max-width:var(--max-w);margin:0 auto;}
+.announcement{background:#000;color:#fff;padding:8px 12px;text-align:center;font-size:13px;}
+.header{display:flex;align-items:center;justify-content:space-between;padding:12px var(--pad);border-bottom:1px solid #eee;background:#fff;}
+.logo{font-weight:700;font-size:18px}
+.hero{display:flex;gap:12px;padding:18px var(--pad);align-items:center;background:var(--muted);border-radius:0 0 18px 18px;}
+.hero-left{flex:1}
+.hero h1{font-size:20px;margin:0 0 8px;font-weight:900}
+.hero p{margin:0 0 12px;color:#555;font-size:13px}
+.btn{display:inline-block;padding:10px 14px;background:#111;color:#fff;border-radius:24px;text-decoration:none}
+.hero-img{width:120px;height:140px;background-size:cover;background-position:center;border-radius:12px;flex:0 0 120px}
+.brand-strip{margin:14px 12px;display:flex;gap:10px;overflow:auto;padding:12px 8px;background:#000;border-radius:12px;align-items:center}
+.brand-strip img{height:26px;opacity:0.95}
+.section-title{font-weight:900;padding:16px var(--pad) 8px;font-size:18px}
+.products{display:flex;gap:12px;padding:0 var(--pad) 24px}
+.product{background:#fff;border-radius:12px;padding:12px;box-shadow:0 2px 8px rgba(0,0,0,0.04);width:50%}
+.thumb{width:100%;height:140px;background-size:cover;background-position:center;border-radius:8px}
+.product h4{margin:10px 0 6px;font-size:14px;font-weight:700}
+.price{font-weight:800;color:#111;font-size:15px}
+.footer{padding:20px;background:#fff;margin-top:20px}
+.newsletter-block{background:#000;color:#fff;padding:18px;border-radius:12px;text-align:center}
+@media(min-width:480px){.site{box-shadow:0 6px 30px rgba(0,0,0,0.06);border-radius:8px}}

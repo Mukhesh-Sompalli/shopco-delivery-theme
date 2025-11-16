@@ -1,0 +1,88 @@
+{
+  "key": "group_product_fields",
+  "title": "Product Fields",
+  "fields": [
+    {
+      "key": "field_price",
+      "label": "Price",
+      "name": "price",
+      "type": "number"
+    },
+    {
+      "key": "field_original_price",
+      "label": "Original Price",
+      "name": "original_price",
+      "type": "number"
+    },
+    {
+      "key": "field_rating",
+      "label": "Rating",
+      "name": "rating",
+      "type": "number"
+    },
+    {
+      "key": "field_gallery",
+      "label": "Gallery",
+      "name": "gallery",
+      "type": "gallery"
+    },
+    {
+      "key": "field_short_description",
+      "label": "Short Description",
+      "name": "short_description",
+      "type": "textarea"
+    },
+    {
+      "key": "field_product_badge",
+      "label": "Product Badge",
+      "name": "product_badge",
+      "type": "text"
+    },
+    {
+      "key": "field_product_colors",
+      "label": "Product Colors",
+      "name": "product_colors",
+      "type": "repeater",
+      "sub_fields": [
+        {
+          "key": "field_color_hex",
+          "label": "Color Hex",
+          "name": "color_hex",
+          "type": "text"
+        },
+        {
+          "key": "field_color_label",
+          "label": "Color Label",
+          "name": "color_label",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "key": "field_product_sizes",
+      "label": "Product Sizes",
+      "name": "product_sizes",
+      "type": "repeater",
+      "sub_fields": [
+        {
+          "key": "field_size_label",
+          "label": "Size Label",
+          "name": "size_label",
+          "type": "text"
+        }
+      ]
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "post_type",
+        "operator": "==",
+        "value": "product"
+      }
+    ]
+  ],
+  "menu_order": 0,
+  "position": "normal",
+  "style": "default"
+}

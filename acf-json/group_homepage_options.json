@@ -1,0 +1,82 @@
+{
+  "key": "group_homepage_options",
+  "title": "Homepage Options",
+  "fields": [
+    {
+      "key": "field_announcement_text",
+      "label": "Announcement Text",
+      "name": "announcement_text",
+      "type": "text"
+    },
+    {
+      "key": "field_site_logo",
+      "label": "Site Logo",
+      "name": "site_logo",
+      "type": "image"
+    },
+    {
+      "key": "field_hero_image",
+      "label": "Hero Image",
+      "name": "hero_image",
+      "type": "image"
+    },
+    {
+      "key": "field_hero_heading",
+      "label": "Hero Heading",
+      "name": "hero_heading",
+      "type": "text"
+    },
+    {
+      "key": "field_hero_subheading",
+      "label": "Hero Subheading",
+      "name": "hero_subheading",
+      "type": "text"
+    },
+    {
+      "key": "field_hero_button_text",
+      "label": "Hero Button Text",
+      "name": "hero_button_text",
+      "type": "text"
+    },
+    {
+      "key": "field_hero_button_link",
+      "label": "Hero Button Link",
+      "name": "hero_button_link",
+      "type": "url"
+    },
+    {
+      "key": "field_brand_logos",
+      "label": "Brand Logos",
+      "name": "brand_logos",
+      "type": "repeater",
+      "sub_fields": [
+        {
+          "key": "field_brand_icon",
+          "label": "Brand Icon",
+          "name": "brand_icon",
+          "type": "image"
+        }
+      ]
+    },
+    {
+      "key": "field_new_arrivals_category",
+      "label": "New Arrivals Category",
+      "name": "new_arrivals_category",
+      "type": "taxonomy",
+      "taxonomy": "product_cat",
+      "field_type": "select"
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "options_page",
+        "operator": "==",
+        "value": "homepage-settings"
+      }
+    ]
+  ],
+  "menu_order": 0,
+  "position": "normal",
+  "style": "default"
+}

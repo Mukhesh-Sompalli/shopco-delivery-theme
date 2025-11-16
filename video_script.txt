@@ -1,0 +1,24 @@
+Video Script - 3 minute walkthrough (Use phone or Chrome DevTools mobile)
+
+1) Intro (0:00-0:10)
+- "Hi, I'm <Your Name>. This short demo shows the ShopCo mobile homepage and admin editing using WordPress + ACF."
+
+2) Frontend demo (0:10-1:20)
+- Open site in mobile view. Scroll from top announcement bar → header → hero → brand logos → New Arrivals.
+- Click the hero CTA and show it links to the New Arrivals anchor.
+- Open a product from New Arrivals and show compact mobile product layout, change qty.
+
+3) Admin update demo (1:20-2:20)
+- Login to WP Admin.
+- Go to Homepage Settings (ACF Options). Edit Announcement text, change Hero heading and upload hero image; save.
+- Show Brand Logos repeater: add/remove logo images.
+- Edit New Arrivals: select product(s) via relationship or change category; save.
+
+4) Product edit demo (2:20-2:40)
+- Go to Products -> edit a product. Change price, gallery images, colors and sizes (ACF product fields). Update.
+
+5) Wrap up (2:40-3:00)
+- Mention ACF JSON included for import, WooCommerce CSV template for product import, and README with installation steps.
+- "Thanks — repository link: <your-github-link>"
+
+Notes: record screen, show clicks and saves, use voiceover to narrate steps.
